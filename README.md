@@ -23,7 +23,7 @@ This organization hosts:
 
 ## Join Us
 We’re always exploring new ideas at the intersection of compliance, HR, and technology.  
-Check our [Careers page](https://pescheck.io/careers) for opportunities.
+Check our [Careers page](https://pescheck.io/vacancies/) for opportunities.
 
 ---
 
